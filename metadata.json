@@ -1,0 +1,6 @@
+{
+  "name": "EIGHT",
+  "description": "EIGHT V8.1 — Isometric pixel-art survival and exploration game featuring a deterministic 1024x1024 procedural world with 9 connected biomes, Magical Floating Spawn Sanctuary, outdoor camp construction with dynamic object placement preview, real object-only lighting, and mobile-first touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
